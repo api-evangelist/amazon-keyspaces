@@ -29,6 +29,12 @@ artifacts:
   capabilities/amazon-keyspaces-capability-edges.yml:
     method: unknown
     evidence: no authorship recorded
+  certification/status.yml:
+    method: unknown
+    evidence: no authorship recorded
+  changelog/amazon-keyspaces-changelog.yml:
+    method: searched
+    evidence: declared in the artifact
   collections/amazon-keyspaces-keyspaces-api.opencollection.json:
     method: derived
     evidence: openapi/amazon-keyspaces-keyspaces-api
@@ -47,6 +53,27 @@ artifacts:
   collections/amazon-keyspaces.postman_collection.json:
     method: derived
     evidence: openapi/amazon-keyspaces
+  compliance/amazon-keyspaces-compliance.yml:
+    method: harvested
+    evidence: declared in the artifact
+  conformance/amazon-keyspaces-conformance.yml:
+    method: derived
+    evidence: declared in the artifact
+  conventions/amazon-keyspaces-conventions.yml:
+    method: searched
+    evidence: declared in the artifact
+  data-model/amazon-keyspaces-data-model.yml:
+    method: derived
+    evidence: declared in the artifact
+  eligibility/amazon-keyspaces-eligibility.yml:
+    method: harvested
+    evidence: declared in the artifact
+  errors/amazon-keyspaces-error-codes.yml:
+    method: searched
+    evidence: declared in the artifact
+  errors/amazon-keyspaces-problem-types.yml:
+    method: derived
+    evidence: declared in the artifact
   examples/amazon-keyspaces-keyspace-example.json:
     method: unknown
     evidence: no authorship recorded
@@ -59,6 +86,9 @@ artifacts:
   front-door-ai/2026-09-17.yml:
     method: unknown
     evidence: no authorship recorded
+  hosts/amazon-keyspaces-hosts.yml:
+    method: derived
+    evidence: declared in the artifact
   integrations/_index.yml:
     method: generated
     evidence: carries an API Evangelist house phrase
@@ -68,7 +98,43 @@ artifacts:
   json-ld/amazon-keyspaces-context.jsonld:
     method: unknown
     evidence: no authorship recorded
+  json-schema/amazon-keyspaces-create-type-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-keyspaces-create-type-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-keyspaces-get-records-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-keyspaces-get-records-output-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-keyspaces-get-shard-iterator-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-keyspaces-get-stream-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-keyspaces-get-stream-output-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-keyspaces-get-type-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-keyspaces-get-type-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
   json-schema/amazon-keyspaces-keyspace-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-keyspaces-list-streams-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-keyspaces-list-types-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-keyspaces-list-types-response-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-keyspaces-table-schema.json:
@@ -83,7 +149,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-02T082323.yml:
+  kin/checks-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -152,10 +218,24 @@ artifacts:
   kin/score-2026-11-02T082323.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  openapi/_original/amazon-keyspaces-openapi.yml:
-    method: harvested
-    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
-      to the provider's source is unverified
+  kin/score-2026-11-06T143934.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  lifecycle/amazon-keyspaces-lifecycle.yml:
+    method: searched
+    evidence: declared in the artifact
+  llms/amazon-keyspaces-llms-provenance.yml:
+    method: unknown
+    evidence: no authorship recorded
+  llms/amazon-keyspaces-llms.txt:
+    method: unknown
+    evidence: no authorship recorded
+  mcp/amazon-keyspaces-mcp.yml:
+    method: searched
+    evidence: declared in the artifact
+  mcp/amazon-keyspaces-tool-crosswalk.yml:
+    method: derived
+    evidence: declared in the artifact
   openapi/amazon-keyspaces-keyspaces-api-openapi.yml:
     method: unknown
     evidence: no authorship recorded
@@ -168,6 +248,12 @@ artifacts:
   openapi/amazon-keyspaces-type-api-openapi.yml:
     method: unknown
     evidence: no authorship recorded
+  packages/amazon-keyspaces-packages.yml:
+    method: searched
+    evidence: declared in the artifact
+  patterns/amazon-keyspaces-patterns.yml:
+    method: derived
+    evidence: declared in the artifact
   plans/amazon-keyspaces-plans-pricing.yml:
     method: searched
     evidence: declared in the artifact
@@ -175,9 +261,12 @@ artifacts:
     method: derived
     evidence: openapi/amazon-keyspaces
   rate-limits/amazon-keyspaces-rate-limits.yml:
-    method: generated
+    method: searched
     evidence: declared in the artifact
   rules/amazon-keyspaces-jsonschema-spectral-rules.yml:
+    method: generated
+    evidence: declared in the artifact
+  rules/amazon-keyspaces-rules.yml:
     method: generated
     evidence: declared in the artifact
   rules/amazon-keyspaces-spectral-rules.yml:
@@ -193,8 +282,31 @@ artifacts:
     method: searched
     evidence: declared in the artifact
   smithy/keyspaces-2022-02-10.json:
+    method: harvested
+    evidence: byte-identical to https://raw.githubusercontent.com/aws/api-models-aws/3cd98287b471c106254abd89279cc87308d38bfd/models/keyspaces/service/2022-02-10/keyspaces-2022-02-10.json
+      (sha256 de2904448cf4, fetched 2026-11-11T21:11:19+00:00)
+  smithy/keyspacesstreams-2024-09-09.json:
+    method: harvested
+    evidence: byte-identical to https://raw.githubusercontent.com/aws/api-models-aws/3cd98287b471c106254abd89279cc87308d38bfd/models/keyspacesstreams/service/2024-09-09/keyspacesstreams-2024-09-09.json
+      (sha256 2914d7086498, fetched 2026-11-11T21:11:19+00:00)
+  terms/amazon-keyspaces-terms-of-service.yml:
+    method: harvested
+    evidence: declared in the artifact
+  vendors/amazon-keyspaces-vendors.yml:
     method: unknown
     evidence: no authorship recorded
   vocabulary/amazon-keyspaces-vocabulary.yaml:
+    method: unknown
+    evidence: no authorship recorded
+  vocabulary/amazon-keyspaces-vocabulary.yml:
+    method: derived
+    evidence: declared in the artifact
+  well-known/amazon-keyspaces-midway-auth-openid-configuration.json:
+    method: unknown
+    evidence: no authorship recorded
+  well-known/amazon-keyspaces-security.txt:
+    method: unknown
+    evidence: no authorship recorded
+  well-known/amazon-keyspaces-well-known.yml:
     method: unknown
     evidence: no authorship recorded

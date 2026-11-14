@@ -1,4 +1,5 @@
 name: Amazon Keyspaces
+
 deliveryModel:
   model: saas
   open_source: false
@@ -11,15 +12,20 @@ deliveryModel:
   - pricing
   generated: '2026-08-28'
   method: derived
+
 specificationVersion: '0.23'
+
 segments:
 - Databases
 - NoSQL
-description: Amazon Keyspaces (for Apache Cassandra) is a scalable, highly available, and managed Apache
-  Cassandra-compatible database service that lets you run Cassandra workloads on AWS without managing
-  servers or software.
+
+description: Amazon Keyspaces (for Apache Cassandra) is a scalable, highly available, and managed Apache Cassandra-compatible database service
+  that lets you run Cassandra workloads on AWS without managing servers or software.
+
 url: https://aws.amazon.com/keyspaces/
+
 type: Index
+
 accessModel:
   pricing: unknown
   onboarding: unknown
@@ -30,10 +36,12 @@ accessModel:
   confidence: low
   source:
   - authentication
+  - rate-limits
   - security
-  generated: '2026-11-06'
+  generated: '2026-11-13'
   method: derived
 image: https://a0.awsstatic.com/libra-css/images/logos/aws_logo_smile_1200x630.png
+
 tags:
 - Amazon Web Services
 - Cassandra
@@ -48,8 +56,179 @@ tags_raw:
 - Managed Database
 - NoSQL
 - Wide Column
+
 created: '2024-01-15'
+
 modified: '2026-09-16'
+
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+  url: https://apievangelist.com
+
+common:
+- type: Spectral
+  url: rules/amazon-keyspaces-spectral-rules.yml
+- type: Spectral
+  url: rules/amazon-keyspaces-rules.yml
+- type: Spectral
+  url: rules/amazon-keyspaces-jsonschema-spectral-rules.yml
+- type: Vocabulary
+  url: vocabulary/amazon-keyspaces-vocabulary.yml
+- type: DataModel
+  url: data-model/amazon-keyspaces-data-model.yml
+- type: ChangeLog
+  url: changelog/amazon-keyspaces-changelog.yml
+- type: Conventions
+  url: conventions/amazon-keyspaces-conventions.yml
+- type: Lifecycle
+  url: lifecycle/amazon-keyspaces-lifecycle.yml
+- type: ErrorCatalog
+  url: errors/amazon-keyspaces-error-codes.yml
+- type: ErrorCatalog
+  url: errors/amazon-keyspaces-problem-types.yml
+- type: Conformance
+  url: conformance/amazon-keyspaces-conformance.yml
+- type: LLMsTxt
+  url: llms/amazon-keyspaces-llms.txt
+- type: ToolCrosswalk
+  url: mcp/amazon-keyspaces-tool-crosswalk.yml
+- type: MCPServer
+  url: mcp/amazon-keyspaces-mcp.yml
+- type: SecurityTxt
+  url: well-known/amazon-keyspaces-security.txt
+- type: WellKnown
+  url: well-known/amazon-keyspaces-well-known.yml
+- type: Hosts
+  url: hosts/amazon-keyspaces-hosts.yml
+- type: Vendors
+  url: vendors/amazon-keyspaces-vendors.yml
+- type: Packages
+  url: packages/amazon-keyspaces-packages.yml
+- type: SignUp
+  url: https://signin.aws.amazon.com/signup?request_type=builderId
+- type: Security
+  url: https://aws.amazon.com/security/?nc2=h_dsc_aa_sec
+- type: Newsroom
+  url: https://aws.amazon.com/media/?nc2=h_sol_ind_med
+- type: CapabilityMap
+  url: capabilities/amazon-keyspaces-capability-edges.yml
+  name: Amazon Keyspaces Business Capability Map
+- type: Plans
+  url: plans/amazon-keyspaces-plans-pricing.yml
+- type: RateLimits
+  url: rate-limits/amazon-keyspaces-rate-limits.yml
+- type: FinOps
+  url: finops/amazon-keyspaces-finops.yml
+- type: Website
+  url: https://aws.amazon.com/keyspaces/
+- type: AgenticAccess
+  url: agentic-access/amazon-keyspaces-agentic-access.yml
+- type: TrustCenter
+  url: security/amazon-keyspaces-trust-center.yml
+- type: VulnerabilityDisclosure
+  url: security/amazon-keyspaces-vulnerability-disclosure.yml
+- type: DomainSecurity
+  url: security/amazon-keyspaces-domain-security.yml
+- type: Authentication
+  url: authentication/amazon-keyspaces-authentication.yml
+- type: PostmanWorkspace
+  url: https://www.postman.com/kinlaneapi/amazon-keyspaces/overview
+- type: Arazzo
+  url: arazzo/amazon-keyspaces-clone-table-workflow.yml
+  name: Amazon Keyspaces Clone Table Schema
+- type: Arazzo
+  url: arazzo/amazon-keyspaces-decommission-keyspace-workflow.yml
+  name: Amazon Keyspaces Decommission Keyspace
+- type: Arazzo
+  url: arazzo/amazon-keyspaces-keyspace-inventory-workflow.yml
+  name: Amazon Keyspaces Keyspace Inventory
+- type: Arazzo
+  url: arazzo/amazon-keyspaces-provision-table-workflow.yml
+  name: Amazon Keyspaces Provision Table
+- type: Arazzo
+  url: arazzo/amazon-keyspaces-restore-table-workflow.yml
+  name: Amazon Keyspaces Restore Table
+- type: Arazzo
+  url: arazzo/amazon-keyspaces-update-table-schema-workflow.yml
+  name: Amazon Keyspaces Update Table Schema
+- type: Support
+  url: https://aws.amazon.com/premiumsupport/
+- type: Console
+  url: https://console.aws.amazon.com/keyspaces/home
+- type: CLI
+  url: https://docs.aws.amazon.com/cli/latest/reference/keyspaces/
+- type: SDKs
+  url: https://aws.amazon.com/tools/
+- type: StatusPage
+  url: https://status.aws.amazon.com/
+- type: Compliance
+  url: https://aws.amazon.com/compliance/
+- type: TermsOfService
+  url: https://aws.amazon.com/service-terms/
+- type: Portal
+  url: https://aws.amazon.com/keyspaces/
+- type: Documentation
+  url: https://docs.aws.amazon.com/keyspaces/
+- type: Pricing
+  url: https://aws.amazon.com/keyspaces/pricing/
+- type: GettingStarted
+  url: https://aws.amazon.com/keyspaces/getting-started/
+- type: FAQ
+  url: https://aws.amazon.com/keyspaces/faqs/
+- type: PrivacyPolicy
+  url: https://aws.amazon.com/privacy/
+- type: Signup
+  url: https://portal.aws.amazon.com/billing/signup
+- type: GitHubOrganization
+  url: https://github.com/aws
+- type: Features
+  data:
+  - name: Cassandra Compatibility
+    description: Fully compatible with Apache Cassandra drivers, tools, and applications with no code changes required.
+  - name: Serverless Scaling
+    description: Automatically scales table throughput and storage up and down based on application traffic.
+  - name: Point-in-Time Recovery
+    description: Continuous backup with PITR enables restoration of tables to any second within the last 35 days.
+  - name: Encryption at Rest
+    description: Data is encrypted at rest by default using AWS managed keys or customer-managed keys via AWS KMS.
+  - name: Virtual Private Cloud (VPC) Support
+    description: Access Amazon Keyspaces from within VPCs using VPC endpoints for enhanced network security.
+  - name: Capacity Modes
+    description: Choose on-demand or provisioned capacity mode with auto scaling for predictable workloads.
+- type: UseCases
+  data:
+  - name: IoT Data Storage
+    description: Store high-volume sensor data and telemetry from IoT devices with wide-column schema.
+  - name: User Activity Tracking
+    description: Track user events, clickstreams, and behavioral data at massive scale.
+  - name: Time-Series Data
+    description: Manage time-series data for monitoring, metrics, and log aggregation.
+  - name: Migrate Cassandra Workloads
+    description: Lift and shift existing Cassandra applications to a fully managed cloud service.
+- type: Integrations
+  data:
+  - name: AWS KMS
+    description: Use customer-managed keys for encryption with AWS Key Management Service.
+  - name: AWS CloudTrail
+    description: Audit all API calls to Amazon Keyspaces for security and compliance.
+  - name: Amazon VPC
+    description: Access Keyspaces securely from within your VPC using VPC endpoints.
+  - name: AWS Identity and Access Management
+    description: Control access to Keyspaces resources using IAM policies and roles.
+- type: SpectralRules
+  url: rules/amazon-keyspaces-spectral-rules.yml
+- type: Vocabulary
+  url: vocabulary/amazon-keyspaces-vocabulary.yaml
+- type: Integrations
+  url: https://aws.amazon.com/marketplace
+- type: UsageTerms
+  url: terms/amazon-keyspaces-terms-of-service.yml
+- type: Attestations
+  url: compliance/amazon-keyspaces-compliance.yml
+- type: Eligibility
+  url: eligibility/amazon-keyspaces-eligibility.yml
+
 apis:
 - aid: amazon-keyspaces:amazon-keyspaces-keyspaces-api
   name: Amazon Keyspaces API
@@ -109,8 +288,7 @@ apis:
     url: json-schema/amazon-keyspaces-table-schema.json
 - aid: amazon-keyspaces:amazon-keyspaces-operations-api
   name: Amazon Keyspaces Keyspaces Operations API
-  description: >-
-    The Keyspaces Operations API from Amazon Keyspaces — 4 operation(s) for keyspaces operations.
+  description: The Keyspaces Operations API from Amazon Keyspaces — 4 operation(s) for keyspaces operations.
   humanURL: https://aws.amazon.com/keyspaces/
   baseURL: https://cassandra.amazonaws.com
   tags:
@@ -118,6 +296,18 @@ apis:
   properties:
   - type: OpenAPI
     url: openapi/amazon-keyspaces-operations-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-keyspaces-get-stream-output-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-keyspaces-get-shard-iterator-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-keyspaces-list-streams-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-keyspaces-get-stream-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-keyspaces-get-records-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-keyspaces-get-records-output-schema.json
 - aid: amazon-keyspaces:amazon-keyspaces-type-api
   name: Amazon Keyspaces Keyspaces Type API
   description: The Keyspaces Type API from Amazon Keyspaces — 4 operation(s) for keyspaces type.
@@ -128,123 +318,19 @@ apis:
   properties:
   - type: OpenAPI
     url: openapi/amazon-keyspaces-type-api-openapi.yml
-common:
-- type: CapabilityMap
-  url: capabilities/amazon-keyspaces-capability-edges.yml
-  name: Amazon Keyspaces Business Capability Map
-- type: Plans
-  url: plans/amazon-keyspaces-plans-pricing.yml
-- type: RateLimits
-  url: rate-limits/amazon-keyspaces-rate-limits.yml
-- type: FinOps
-  url: finops/amazon-keyspaces-finops.yml
-- type: Website
-  url: https://aws.amazon.com/keyspaces/
-- type: AgenticAccess
-  url: agentic-access/amazon-keyspaces-agentic-access.yml
-- type: TrustCenter
-  url: security/amazon-keyspaces-trust-center.yml
-- type: VulnerabilityDisclosure
-  url: security/amazon-keyspaces-vulnerability-disclosure.yml
-- type: DomainSecurity
-  url: security/amazon-keyspaces-domain-security.yml
-- type: Authentication
-  url: authentication/amazon-keyspaces-authentication.yml
-- type: PostmanWorkspace
-  url: https://www.postman.com/kinlaneapi/amazon-keyspaces/overview
-- type: Arazzo
-  url: arazzo/amazon-keyspaces-clone-table-workflow.yml
-  name: Amazon Keyspaces Clone Table Schema
-- type: Arazzo
-  url: arazzo/amazon-keyspaces-decommission-keyspace-workflow.yml
-  name: Amazon Keyspaces Decommission Keyspace
-- type: Arazzo
-  url: arazzo/amazon-keyspaces-keyspace-inventory-workflow.yml
-  name: Amazon Keyspaces Keyspace Inventory
-- type: Arazzo
-  url: arazzo/amazon-keyspaces-provision-table-workflow.yml
-  name: Amazon Keyspaces Provision Table
-- type: Arazzo
-  url: arazzo/amazon-keyspaces-restore-table-workflow.yml
-  name: Amazon Keyspaces Restore Table
-- type: Arazzo
-  url: arazzo/amazon-keyspaces-update-table-schema-workflow.yml
-  name: Amazon Keyspaces Update Table Schema
-- type: Blog
-  url: https://aws.amazon.com/blogs/database/category/database/amazon-keyspaces/
-- type: Support
-  url: https://aws.amazon.com/premiumsupport/
-- type: Console
-  url: https://console.aws.amazon.com/keyspaces/home
-- type: CLI
-  url: https://docs.aws.amazon.com/cli/latest/reference/keyspaces/
-- type: SDKs
-  url: https://aws.amazon.com/tools/
-- type: StatusPage
-  url: https://status.aws.amazon.com/
-- type: Compliance
-  url: https://aws.amazon.com/compliance/
-- type: TermsOfService
-  url: https://aws.amazon.com/service-terms/
-- type: Portal
-  url: https://aws.amazon.com/keyspaces/
-- type: Documentation
-  url: https://docs.aws.amazon.com/keyspaces/
-- type: Pricing
-  url: https://aws.amazon.com/keyspaces/pricing/
-- type: GettingStarted
-  url: https://aws.amazon.com/keyspaces/getting-started/
-- type: FAQ
-  url: https://aws.amazon.com/keyspaces/faqs/
-- type: PrivacyPolicy
-  url: https://aws.amazon.com/privacy/
-- type: Signup
-  url: https://portal.aws.amazon.com/billing/signup
-- type: GitHubOrganization
-  url: https://github.com/aws
-- type: Features
-  data:
-  - name: Cassandra Compatibility
-    description: Fully compatible with Apache Cassandra drivers, tools, and applications with no code
-      changes required.
-  - name: Serverless Scaling
-    description: Automatically scales table throughput and storage up and down based on application traffic.
-  - name: Point-in-Time Recovery
-    description: Continuous backup with PITR enables restoration of tables to any second within the last
-      35 days.
-  - name: Encryption at Rest
-    description: Data is encrypted at rest by default using AWS managed keys or customer-managed keys
-      via AWS KMS.
-  - name: Virtual Private Cloud (VPC) Support
-    description: Access Amazon Keyspaces from within VPCs using VPC endpoints for enhanced network security.
-  - name: Capacity Modes
-    description: Choose on-demand or provisioned capacity mode with auto scaling for predictable workloads.
-- type: UseCases
-  data:
-  - name: IoT Data Storage
-    description: Store high-volume sensor data and telemetry from IoT devices with wide-column schema.
-  - name: User Activity Tracking
-    description: Track user events, clickstreams, and behavioral data at massive scale.
-  - name: Time-Series Data
-    description: Manage time-series data for monitoring, metrics, and log aggregation.
-  - name: Migrate Cassandra Workloads
-    description: Lift and shift existing Cassandra applications to a fully managed cloud service.
-- type: Integrations
-  data:
-  - name: AWS KMS
-    description: Use customer-managed keys for encryption with AWS Key Management Service.
-  - name: AWS CloudTrail
-    description: Audit all API calls to Amazon Keyspaces for security and compliance.
-  - name: Amazon VPC
-    description: Access Keyspaces securely from within your VPC using VPC endpoints.
-  - name: AWS Identity and Access Management
-    description: Control access to Keyspaces resources using IAM policies and roles.
-- type: SpectralRules
-  url: rules/amazon-keyspaces-spectral-rules.yml
-- type: Vocabulary
-  url: vocabulary/amazon-keyspaces-vocabulary.yaml
-- type: Integrations
-  url: https://aws.amazon.com/marketplace
+  - type: JSONSchema
+    url: json-schema/amazon-keyspaces-get-type-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-keyspaces-create-type-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-keyspaces-list-types-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-keyspaces-get-type-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-keyspaces-create-type-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-keyspaces-list-types-response-schema.json
+
 integrations:
 - name: Agent Mode
 - name: Sign in
@@ -254,10 +340,14 @@ integrations:
 - name: Why AWS Marketplace?
 - name: Get started in AWS Marketplace
 - name: Manage Your Account
-maintainers:
-- FN: Kin Lane
-  email: kin@apievangelist.com
-  url: https://apievangelist.com
+
 include: []
+
 x-parent: amazon-web-services
+
 x-relationship: product
+x-enrichment:
+  date: '2026-11-11'
+  status: enriched
+  artifacts_added: 6
+  pass: local-v6
